@@ -1,4 +1,6 @@
-# Cross-agent debugging skills
+# FaultKit
+
+**Cross-agent debugging skills**
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-yellow.svg)](LICENSE)
 [![Agent Skills spec](https://img.shields.io/badge/Agent%20Skills-spec-blue)](https://agentskills.io/specification)
@@ -17,17 +19,17 @@ The skills live in [`skills/`](skills/) in this repository. Copy each skill dire
 macOS / Linux (shell):
 
 ```bash
-git clone https://github.com/kearns2000/debugging-skills.git /tmp/debugging-skills
+git clone https://github.com/kearns2000/FaultKit.git /tmp/FaultKit
 mkdir -p .agents/skills
-cp -Rn /tmp/debugging-skills/skills/* .agents/skills/
+cp -Rn /tmp/FaultKit/skills/* .agents/skills/
 ```
 
 Windows (PowerShell):
 
 ```powershell
-git clone https://github.com/kearns2000/debugging-skills.git $env:TEMP\debugging-skills
+git clone https://github.com/kearns2000/FaultKit.git $env:TEMP\FaultKit
 New-Item -ItemType Directory -Force -Path .agents/skills | Out-Null
-Get-ChildItem $env:TEMP\debugging-skills\skills -Directory | ForEach-Object {
+Get-ChildItem $env:TEMP\FaultKit\skills -Directory | ForEach-Object {
     $dest = Join-Path '.agents/skills' $_.Name
     if (-not (Test-Path -LiteralPath $dest)) { Copy-Item $_.FullName $dest -Recurse }
 }

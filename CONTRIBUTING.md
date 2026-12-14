@@ -1,6 +1,6 @@
 # Contributing
 
-Thanks for helping improve these debugging skills. This guide covers how to propose changes, add a new skill and get a pull request merged.
+Thanks for helping improve FaultKit. This guide covers how to propose changes, add a new skill and get a pull request merged.
 
 ## Ways to contribute
 
@@ -11,7 +11,7 @@ Thanks for helping improve these debugging skills. This guide covers how to prop
 ## Repository layout
 
 ```text
-debugging-skills/
+FaultKit/
 ├── README.md
 ├── CONTRIBUTING.md
 └── skills/
