@@ -1,5 +1,6 @@
 # Cross-agent debugging skills
 
+[![License: MIT](https://img.shields.io/badge/license-MIT-yellow.svg)](LICENSE)
 [![Agent Skills spec](https://img.shields.io/badge/Agent%20Skills-spec-blue)](https://agentskills.io/specification)
 [![Skills](https://img.shields.io/badge/skills-12-informational)](#commands)
 [![.NET](https://img.shields.io/badge/.NET-focused-512BD4?logo=dotnet&logoColor=white)](#commands)
@@ -177,6 +178,14 @@ modify source code without explicit approval.
 ```
 
 These instructions are behavioural guidance, not enforced security restrictions. Keep normal read-only permissions, tool approvals and organisational policies in place. Redact secrets and distinguish confirmed evidence from hypotheses.
+
+## Contributing
+
+Contributions are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md) for how to report a problem, propose a new skill and open a pull request.
+
+## License
+
+Released under the [MIT License](LICENSE).
 
 ## References
 
